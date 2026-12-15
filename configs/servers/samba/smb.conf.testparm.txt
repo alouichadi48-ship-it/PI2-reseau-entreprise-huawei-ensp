@@ -1,0 +1,46 @@
+# Transcription de la sortie « testparm » du serveur SERVEUR-INTRANET (172.16.1.70),
+# telle qu'elle apparait dans la figure 8.2 du rapport
+# (evidence/08-samba/testparm-partages.png).
+# Ce n'est pas une copie du fichier /etc/samba/smb.conf : seuls les parametres
+# affiches par testparm sont reproduits. Aucun secret ne figure dans cette sortie.
+
+# Global parameters
+[global]
+	bind interfaces only = Yes
+	interfaces = lo ens160
+	security = USER
+	server min protocol = SMB2
+	server string = Serveur de stockage Entreprise
+	idmap config * : backend = tdb
+
+
+[Direction]
+	create mask = 0660
+	directory mask = 02770
+	path = /srv/samba/direction
+	read only = No
+	valid users = @grp_direction
+
+
+[Finance]
+	create mask = 0660
+	directory mask = 02770
+	path = /srv/samba/finance
+	read only = No
+	valid users = @grp_finance
+
+
+[IT]
+	create mask = 0660
+	directory mask = 02770
+	path = /srv/samba/it
+	read only = No
+	valid users = @grp_it
+
+
+[Commun]
+	create mask = 0660
+	directory mask = 02770
+	path = /srv/samba/commun
+	read only = No
+	valid users = @grp_commun

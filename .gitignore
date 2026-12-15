@@ -1,0 +1,54 @@
+# --- Images et fichiers binaires eNSP / Huawei (non publiables) ---
+*.efz
+*.vdi
+*.vmdk
+*.ova
+*.ovf
+*.iso
+*.img
+*.bin
+vrpcfg.zip
+vfw_usg*
+# dossiers GUID des équipements (flash, vrpcfg) recréés par eNSP
+lab/ensp/*/
+
+# --- Machines virtuelles VMware ---
+*.vmx
+*.vmxf
+*.vmsd
+*.vmss
+*.nvram
+*.vmem
+*.lck/
+
+# --- Captures et archives brutes ---
+*.zip
+*.7z
+*.rar
+*.pcap
+*.pcapng
+Captures_originales/
+Captures_complementaires/
+
+# --- Secrets potentiels ---
+*.key
+*.pem
+*.p12
+*.pfx
+*.psk
+.env
+*secret*
+*password*
+known_hosts
+
+# --- Brouillons / bureautique temporaire ---
+~$*
+*.tmp
+*.bak
+
+# --- Python / OS ---
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
